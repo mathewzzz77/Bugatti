@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUGATTI | Shaping the Future of Luxury & Performance</title>
+    <meta name="description"
+        content="Experience the pinnacle of automotive art. Discover the Bugatti Tourbillon, Chiron, and Bolide - where incomparable design meets unmatched V16 performance.">
+    
+    <!-- Google Fonts: Cinzel for elegant luxury headers, Montserrat for modern high-tech details, JetBrains Mono for specs -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600&family=Montserrat:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Scroll Progress Line -->
+    <div class="scroll-progress-bar" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Background Grid & Lighting Vignette -->
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true"></div>
+
+    <!-- Film Grain Overlay -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Custom Luxury Cursor -->
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+        <div class="cursor-text" id="cursor-text">BUGATTI</div>
+    </div>
+
+    <!-- Floating Circular Scroll Progress & Back-To-Top Button -->
+    <div class="scroll-top-btn" id="scroll-top-btn" title="Back to Top" data-magnetic>
+        <svg class="progress-ring-svg" width="54" height="54">
+            <circle class="progress-ring-circle-bg" cx="27" cy="27" r="23" />
+            <circle class="progress-ring-circle" id="progress-circle" cx="27" cy="27" r="23" />
+        </svg>
+        <span class="scroll-pct-text" id="scroll-pct">0%</span>
+        <span class="arrow-up">↑</span>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#hero" class="logo" id="logo-link" data-magnetic>
+                <svg viewBox="0 0 160 40" width="150" height="40" fill="currentColor">
+                    <text x="2" y="28" font-family="'Cinzel', serif" font-weight="900" font-size="22" letter-spacing="4">BUGATTI</text>
+                </svg>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#car-zoom" class="nav-link">Fly-Through</a>
+                <a href="#specs" class="nav-link">Performance</a>
+                <a href="#cockpit" class="nav-link">Cockpit</a>
+                <a href="#engineering" class="nav-link">V16 Power</a>
+                <a href="#showcase" class="nav-link">Models</a>
+            </nav>
+            <div class="cta-container">
+                <a href="#contact" class="btn-primary" id="btn-inquire" data-magnetic>Request Delegate</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scroll Main Wrapper -->
+    <main class="scroll-container" id="scroll-container">
+
+        <!-- HERO SECTION: Multi-Velocity Parallax Zoom & Layer Shifting -->
+        <section class="section-hero" id="hero">
+            <!-- Parallax Background Image with Zoom & Translate -->
+            <div class="hero-bg-wrapper">
+                <div class="hero-bg" style="background-image: url('assets/hero.png');" data-scroll-zoom="1.5"></div>
+                <div class="hero-overlay"></div>
+            </div>
+
+            <!-- Horizontal & Vertical Floating Watermarks -->
+            <div class="hero-watermark" data-scroll-speed="-0.7">
+                <span>BUGATTI</span>
+            </div>
+
+            <!-- Floating Stamp Badges moving at different speeds -->
+            <div class="hero-badge hero-badge-left" data-scroll-speed="0.5">
+                <span class="badge-tag">MOLSHEIM, FRANCE</span>
+                <span class="badge-code">V16-HYBRID • 1800HP</span>
+            </div>
+
+            <div class="hero-badge hero-badge-right" data-scroll-speed="-0.35">
+                <div class="badge-circle">
+                    <svg viewBox="0 0 100 100" width="90" height="90">
+                        <path id="heroCirclePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="none"/>
+                        <text font-size="10" fill="currentColor" letter-spacing="2">
+                            <textPath href="#heroCirclePath">BUGATTI TOURBILLON • V16 POWER •</textPath>
+                        </text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- 3D Card Content Floating UP on Scroll with Inertia Skew -->
+            <div class="hero-content 3d-card" id="hero-3d-card" data-scroll-speed="0.35" data-scroll-skew="true">
+                <div class="hero-layer hero-layer-bg" data-layer-depth="0.2">
+                    <div class="hero-glow-sphere"></div>
+                </div>
+
+                <div class="hero-layer hero-layer-mid" data-layer-depth="0.6">
+                    <h2 class="hero-subtitle">THE NEW BENCHMARK OF HYPERCARS</h2>
+                    <h1 class="hero-title">BUGATTI TOURBILLON</h1>
+                </div>
+
+                <div class="hero-layer hero-layer-fg" data-layer-depth="1.2">
+                    <p class="hero-description">An epoch of utter elegance and performance. 1,800 horsepower unleashed by a naturally aspirated 8.3L V16 engine paired with three electric motors.</p>
+                    <div class="hero-buttons">
+                        <a href="#car-zoom" class="btn-glow" data-magnetic>Launch Fly-Through</a>
+                        <a href="#engineering" class="btn-outline" data-magnetic>Watch Story</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator" id="scroll-indicator">
+                <span class="scroll-line"></span>
+                <span class="scroll-text">SCROLL DOWN TO FLY CAR TO FRONT SCREEN</span>
+            </div>
+
+            <!-- Dual-Direction Horizontal Scroll Marquee -->
+            <div class="hero-marquee-bar">
+                <div class="marquee-track track-1" id="marquee-track-1" data-scroll-marquee="-1.2">
+                    <div class="marquee-content">
+                        <span>1,800 HORSEPOWER</span> <span class="dot">•</span>
+                        <span>NATURALLY ASPIRATED V16</span> <span class="dot">•</span>
+                        <span>445 KM/H TOP SPEED</span> <span class="dot">•</span>
+                        <span>SWISS HOROLOGY INSTRUMENTS</span> <span class="dot">•</span>
+                        <span>0-100 KM/H IN 2.0 SECONDS</span> <span class="dot">•</span>
+                    </div>
+                    <div class="marquee-content" aria-hidden="true">
+                        <span>1,800 HORSEPOWER</span> <span class="dot">•</span>
+                        <span>NATURALLY ASPIRATED V16</span> <span class="dot">•</span>
+                        <span>445 KM/H TOP SPEED</span> <span class="dot">•</span>
+                        <span>SWISS HOROLOGY INSTRUMENTS</span> <span class="dot">•</span>
+                        <span>0-100 KM/H IN 2.0 SECONDS</span> <span class="dot">•</span>
+                    </div>
+                </div>
+
+                <div class="marquee-track track-2" id="marquee-track-2" data-scroll-marquee="1.2">
+                    <div class="marquee-content">
+                        <span>MOLSHEIM ATELIER</span> <span class="dot">•</span>
+                        <span>COSWORTH V16</span> <span class="dot">•</span>
+                        <span>ACTIVE AERODYNAMICS</span> <span class="dot">•</span>
+                        <span>SAPPHIRE & RUBY INSTRUMENTS</span> <span class="dot">•</span>
+                        <span>TORQUE VECTORING</span> <span class="dot">•</span>
+                    </div>
+                    <div class="marquee-content" aria-hidden="true">
+                        <span>MOLSHEIM ATELIER</span> <span class="dot">•</span>
+                        <span>COSWORTH V16</span> <span class="dot">•</span>
+                        <span>ACTIVE AERODYNAMICS</span> <span class="dot">•</span>
+                        <span>SAPPHIRE & RUBY INSTRUMENTS</span> <span class="dot">•</span>
+                        <span>TORQUE VECTORING</span> <span class="dot">•</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D CAR FLY-THROUGH SECTION: Car zooms from back to front of screen on scroll -->
+        <section class="section-car-zoom" id="car-zoom">
+            <div class="zoom-stage">
+                <!-- Background Lighting & Speed Tunnel -->
+                <div class="zoom-light-tunnel"></div>
+                <div class="zoom-watermark" data-scroll-horizontal="0.6">AERODYNAMICS</div>
+                
+                <!-- Floating Side Text Cards that move apart as car zooms -->
+                <div class="zoom-text-card text-left" id="zoom-text-left">
+                    <span class="card-tag">ACTIVE AERO</span>
+                    <h3>ENGINEERED TO DEFY AIR RESISTANCE</h3>
+                    <p>Sub-surface venturi tunnels channel massive downforce while maintaining low drag coefficient.</p>
+                </div>
+
+                <div class="zoom-text-card text-right" id="zoom-text-right">
+                    <span class="card-tag">1800 HP HYBRID</span>
+                    <h3>IMMEDIATE TORQUE VECTORING</h3>
+                    <p>Front twin-motor drive system propels the hypercar from 0 to 100 km/h in 2.0 seconds flat.</p>
+                </div>
+
+                <!-- THE CAR PNG THAT ZOOMS TO THE FRONT OF THE SCREEN -->
+                <div class="car-flythrough-wrapper" id="car-flythrough-wrapper">
+                    <div class="car-headlamp-glow"></div>
+                    <img src="assets/chiron.png" alt="Bugatti Fly-Through Hypercar" class="car-flythrough-img" id="car-flythrough-img">
+                </div>
+
+                <div class="zoom-hint">
+                    <span>ZOOMING PAST SCREEN</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPECS SECTION: Staggered Scroll Parallax & Animated Counterup -->
+        <section class="section-specs" id="specs">
+            <div class="specs-bg-watermark" data-scroll-horizontal="-0.6">PERFORMANCE</div>
+            
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">ENGINEERING TRIUMPH</span>
+                    <h2 class="section-title large">UNRIVALED METRICS</h2>
+                </div>
+
+                <!-- Staggered Card Multi-Speed Scroll -->
+                <div class="specs-grid">
+                    
+                    <!-- SPEC CARD 1 -->
+                    <div class="spec-card 3d-spec-card" id="spec-power" data-tilt data-scroll-speed="0.1" data-scroll-skew="true">
+                        <div class="card-glare"></div>
+                        <div class="card-inner-layer" data-layer-depth="0.3">
+                            <span class="spec-badge">POWER</span>
+                        </div>
+                        <div class="card-inner-layer" data-layer-depth="0.7">
+                            <div class="spec-value"><span class="counter-num" data-count="1800">0</span> <span class="spec-unit">HP</span></div>
+                            <div class="spec-label">TOTAL HYBRID OUTPUT</div>
+                            <p class="spec-detail">Naturally Aspirated V16 engine developed with Cosworth, paired with 3 electric drivetrains.</p>
+                        </div>
+                    </div>
+
+                    <!-- SPEC CARD 2 -->
+                    <div class="spec-card 3d-spec-card" id="spec-speed" data-tilt data-scroll-speed="0.25" data-scroll-skew="true">
+                        <div class="card-glare"></div>
+                        <div class="card-inner-layer" data-layer-depth="0.3">
+                            <span class="spec-badge">VELOCITY</span>
+                        </div>
+                        <div class="card-inner-layer" data-layer-depth="0.7">
+                            <div class="spec-value"><span class="counter-num" data-count="445">0</span> <span class="spec-unit">KM/H</span></div>
+                            <div class="spec-label">TERMINAL SPEED</div>
+                            <p class="spec-detail">Electronically managed active aero control key for supreme ground stability.</p>
+                        </div>
+                    </div>
+
+                    <!-- SPEC CARD 3 -->
+                    <div class="spec-card 3d-spec-card" id="spec-accel" data-tilt data-scroll-speed="0.4" data-scroll-skew="true">
+                        <div class="card-glare"></div>
+                        <div class="card-inner-layer" data-layer-depth="0.3">
+                            <span class="spec-badge">THRUST</span>
+                        </div>
+                        <div class="card-inner-layer" data-layer-depth="0.7">
+                            <div class="spec-value"><span class="counter-num" data-count="2.0" data-decimals="1">0.0</span> <span class="spec-unit">S</span></div>
+                            <div class="spec-label">0 - 100 KM/H</div>
+                            <p class="spec-detail">Instant torque vectoring from front electric motors delivers immediate launch acceleration.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- COCKPIT PARALLAX SECTION: Image Clip Reveal & Dual Horizontal Watermarks -->
+        <section class="parallax-section" id="cockpit">
+            <div class="parallax-img-stage" data-scroll-clip="true">
+                <img src="assets/interior.png" alt="Bugatti Cockpit" class="parallax-img-element" data-scroll-bg="-0.3">
+            </div>
+            <div class="parallax-overlay"></div>
+            
+            <div class="parallax-watermark" data-scroll-horizontal="0.5">HOROLOGY</div>
+            <div class="parallax-watermark bottom-right" data-scroll-horizontal="-0.5">SWISS MADE</div>
+            
+            <div class="parallax-content-wrapper">
+                <div class="parallax-card 3d-card" id="cockpit-card" data-tilt data-scroll-speed="0.15" data-scroll-skew="true">
+                    <div class="card-glare"></div>
+                    <div class="card-inner-layer" data-layer-depth="0.6">
+                        <span class="section-tag">COCKPIT ARTISTRY</span>
+                        <h2 class="section-title">A TRIBUTE TO SWISS HOROLOGY</h2>
+                        <p class="section-text">Step into a sanctuary of pure mechanical horology. The Bugatti Tourbillon cockpit dispenses with digital displays in favor of precision analog gauges engineered by Swiss watchmakers, composed of titanium, sapphire, and ruby.</p>
+                        <a href="#showcase" class="btn-link" data-magnetic>View Interior Details <span class="arrow">&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENGINE PARALLAX SECTION: Image Clip & Opposite Card Slide -->
+        <section class="parallax-section" id="engineering">
+            <div class="parallax-img-stage" data-scroll-clip="true">
+                <img src="assets/engine.png" alt="Bugatti V16 Engine" class="parallax-img-element" data-scroll-bg="-0.3">
+            </div>
+            <div class="parallax-overlay"></div>
+            <div class="parallax-watermark right" data-scroll-horizontal="-0.5">V16 SOUL</div>
+            <div class="parallax-watermark bottom-left" data-scroll-horizontal="0.5">9000 RPM</div>
+            
+            <div class="parallax-content-wrapper right-align">
+                <div class="parallax-card 3d-card" id="engine-card" data-tilt data-scroll-speed="0.15" data-scroll-skew="true">
+                    <div class="card-glare"></div>
+                    <div class="card-inner-layer" data-layer-depth="0.6">
+                        <span class="section-tag">ENGINEERING PIECE</span>
+                        <h2 class="section-title">THE 9,000 RPM V16 SOUL</h2>
+                        <p class="section-text">At the heart of the Tourbillon lies an engineering masterpiece: an all-new 8.3-liter naturally aspirated V16 engine developed with Cosworth. Redlining at 9,000 RPM, it produces an unadulterated acoustic symphony.</p>
+                        <a href="#showcase" class="btn-link" data-magnetic>Explore Drivetrain <span class="arrow">&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE MODEL SHOWCASE -->
+        <section class="section-showcase" id="showcase">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">BUGATTI FLEET</span>
+                    <h2 class="section-title large">SELECT YOUR METEOR</h2>
+                </div>
+
+                <!-- Hidden Radio Controllers -->
+                <input type="radio" id="tab-tourbillon" name="bugatti-models" class="radio-switcher" checked>
+                <input type="radio" id="tab-chiron" name="bugatti-models" class="radio-switcher">
+                <input type="radio" id="tab-bolide" name="bugatti-models" class="radio-switcher">
+
+                <!-- Label tabs styled as buttons -->
+                <div class="showcase-tabs">
+                    <label for="tab-tourbillon" class="tab-btn btn-tourbillon" data-magnetic>TOURBILLON</label>
+                    <label for="tab-chiron" class="tab-btn btn-chiron" data-magnetic>CHIRON SUPER SPORT</label>
+                    <label for="tab-bolide" class="tab-btn btn-bolide" data-magnetic>BOLIDE</label>
+                </div>
+
+                <!-- Showcase container -->
+                <div class="showcase-wrapper">
+
+                    <!-- DISPLAY 1: TOURBILLON -->
+                    <div class="showcase-display display-tourbillon">
+                        <div class="showcase-visual 3d-stage" data-tilt>
+                            <div class="glow-sphere" data-layer-depth="0.2"></div>
+                            <img src="assets/hero.png" alt="Bugatti Tourbillon" class="showcase-img" data-layer-depth="0.8">
+                            <div class="card-glare"></div>
+                        </div>
+
+                        <div class="showcase-info">
+                            <h3 class="model-name">BUGATTI TOURBILLON</h3>
+                            <p class="model-desc">The latest masterpiece. A hybrid tour de force matching a high-revving V16 with three electric motors, creating a seamless envelope of acceleration.</p>
+
+                            <div class="model-stats">
+                                <div class="stat-item">
+                                    <span class="stat-lbl">ENGINE</span>
+                                    <span class="stat-val">8.3L V16 Hybrid</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">POWER</span>
+                                    <span class="stat-val">1,800 HP</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">TOP SPEED</span>
+                                    <span class="stat-val">445 KM/H</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">0 - 100 KM/H</span>
+                                    <span class="stat-val">2.0 SECONDS</span>
+                                </div>
+                            </div>
+                            <a href="#contact" class="btn-glow full-width" data-magnetic>Reserve Allocation</a>
+                        </div>
+                    </div>
+
+                    <!-- DISPLAY 2: CHIRON -->
+                    <div class="showcase-display display-chiron">
+                        <div class="showcase-visual 3d-stage" data-tilt>
+                            <div class="glow-sphere" data-layer-depth="0.2"></div>
+                            <img src="assets/chiron.png" alt="Bugatti Chiron" class="showcase-img" data-layer-depth="0.8">
+                            <div class="card-glare"></div>
+                        </div>
+
+                        <div class="showcase-info">
+                            <h3 class="model-name">CHIRON SUPER SPORT</h3>
+                            <p class="model-desc">The ultimate road grand tourer. A quad-turbocharged 8.0-liter W16 engine delivering unmatched aerodynamic control and relentless luxury.</p>
+
+                            <div class="model-stats">
+                                <div class="stat-item">
+                                    <span class="stat-lbl">ENGINE</span>
+                                    <span class="stat-val">8.0L W16 Quad-Turbo</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">POWER</span>
+                                    <span class="stat-val">1,600 HP</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">TOP SPEED</span>
+                                    <span class="stat-val">440 KM/H</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">0 - 100 KM/H</span>
+                                    <span class="stat-val">2.2 SECONDS</span>
+                                </div>
+                            </div>
+                            <a href="#contact" class="btn-glow full-width" data-magnetic>Reserve Allocation</a>
+                        </div>
+                    </div>
+
+                    <!-- DISPLAY 3: BOLIDE -->
+                    <div class="showcase-display display-bolide">
+                        <div class="showcase-visual 3d-stage" data-tilt>
+                            <div class="glow-sphere" data-layer-depth="0.2"></div>
+                            <img src="assets/bolide.png" alt="Bugatti Bolide" class="showcase-img" data-layer-depth="0.8">
+                            <div class="card-glare"></div>
+                        </div>
+
+                        <div class="showcase-info">
+                            <h3 class="model-name">BUGATTI BOLIDE</h3>
+                            <p class="model-desc">The track-only extreme hyper sports car. Stripped of road restrictions for raw aerodynamic weight reduction, maximizing track speed G-forces.</p>
+
+                            <div class="model-stats">
+                                <div class="stat-item">
+                                    <span class="stat-lbl">ENGINE</span>
+                                    <span class="stat-val">8.0L W16 Quad-Turbo</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">POWER</span>
+                                    <span class="stat-val">1,850 HP</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">TOP SPEED</span>
+                                    <span class="stat-val">500+ KM/H</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-lbl">0 - 100 KM/H</span>
+                                    <span class="stat-val">2.17 SECONDS</span>
+                                </div>
+                            </div>
+                            <a href="#contact" class="btn-glow full-width" data-magnetic>Reserve Allocation</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- DELEGATE CONTACT SECTION -->
+        <section class="section-contact" id="contact">
+            <div class="container narrow">
+                <div class="contact-card 3d-card" data-tilt>
+                    <span class="section-tag">EXCLUSIVE ACCESS</span>
+                    <h2 class="section-title text-center">REQUEST A CONSULTATION</h2>
+                    <p class="section-text text-center">Connect with a Bugatti Ambassador to tailor your commissioning process and secure your build slot.</p>
+
+                    <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); alert('Request logged. A Bugatti Delegate will contact you shortly.');">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" required placeholder="Ettore Bugatti">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required placeholder="ettore@bugatti.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">Model of Interest</label>
+                            <select id="interest">
+                                <option value="tourbillon">Bugatti Tourbillon</option>
+                                <option value="chiron">Bugatti Chiron Super Sport</option>
+                                <option value="bolide">Bugatti Bolide</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Salutation / Message</label>
+                            <textarea id="message" rows="4" placeholder="Share details regarding your request..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-glow full-width" data-magnetic>Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREMIUM MINIMAL FOOTER -->
+        <footer class="main-footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <h2 class="footer-logo">BUGATTI</h2>
+                        <p class="footer-tagline">If comparable, it is no longer Bugatti.</p>
+                    </div>
+                    <div class="footer-links">
+                        <div class="link-col">
+                            <h4>Hypercars</h4>
+                            <a href="#showcase">Tourbillon</a>
+                            <a href="#showcase">Chiron</a>
+                            <a href="#showcase">Bolide</a>
+                            <a href="#showcase">Centodieci</a>
+                        </div>
+                        <div class="link-col">
+                            <h4>Heritage</h4>
+                            <a href="#hero">Ettore Bugatti</a>
+                            <a href="#hero">Molsheim Atelier</a>
+                            <a href="#hero">Type 35</a>
+                            <a href="#hero">La Voiture Noire</a>
+                        </div>
+                        <div class="link-col">
+                            <h4>Legal</h4>
+                            <a href="#hero">Privacy Policy</a>
+                            <a href="#hero">Cookie Settings</a>
+                            <a href="#hero">Corporate Data</a>
+                            <a href="#hero">Press</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 BUGATTI AUTOMOBILES S.A.S. All rights reserved. Built for luxury. Designed for speeds.</p>
+                    <div class="social-icons">
+                        <a href="#hero" aria-label="Instagram" data-magnetic>IG</a>
+                        <a href="#hero" aria-label="YouTube" data-magnetic>YT</a>
+                        <a href="#hero" aria-label="X (Twitter)" data-magnetic>X</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- JavaScript Parallax Engine -->
+    <script src="app.js"></script>
+</body>
+
+</html>
